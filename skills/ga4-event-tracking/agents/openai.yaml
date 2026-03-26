@@ -1,0 +1,7 @@
+interface:
+  display_name: "GA4 Event Tracking"
+  short_description: "Add or review GA4 tracking for HTML websites"
+  default_prompt: "Use $ga4-event-tracking to add or review GA4 event tracking on this HTML site."
+
+policy:
+  allow_implicit_invocation: true

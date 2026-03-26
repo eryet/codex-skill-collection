@@ -1,0 +1,7 @@
+interface:
+  display_name: "Waifu2x"
+  short_description: "Upscale local images with waifu2x-ncnn-vulkan"
+  default_prompt: "Use $waifu2x to upscale this image or folder with waifu2x-ncnn-vulkan."
+
+policy:
+  allow_implicit_invocation: true
