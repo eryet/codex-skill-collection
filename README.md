@@ -7,9 +7,14 @@ This repo contains reusable Codex skills plus a small set of repo helpers for va
 - `ga4-event-tracking` - Add, review, or update GA4 event tracking on HTML sites with data attributes and a reusable JavaScript tracker.
 - `waifu2x` - Upscale one image or a folder of images with `waifu2x-ncnn-vulkan`.
 
+## Pets
+
+- `miku` - A Hatsune Miku-inspired Codex pet.
+
 ## Layout
 
 - `skills/` - Skill sources. Each skill includes `SKILL.md` and may also include `agents/`, `references/`, and `assets/`.
+- `pets/` - Codex pet sources. Copy a pet folder into `~/.codex/pets/` to install it locally.
 - `scripts/` - Repo helper scripts for validation and packaging.
 - `dist/` - Generated `.skill` archives created by `scripts/package.py`.
 
@@ -27,6 +32,7 @@ This repo contains reusable Codex skills plus a small set of repo helpers for va
 
 - Copy `skills/<skill-name>/` into `~/.codex/skills/`.
 - Or distribute the packaged archive from `dist/` and extract it into `~/.codex/skills/`.
+- Copy `pets/<pet-name>/` into `~/.codex/pets/`.
 
 ## Notes
 
