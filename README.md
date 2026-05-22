@@ -9,6 +9,7 @@ This repo contains reusable Codex skills plus a small set of repo helpers for va
 
 ## Pets
 
+- `cherry-bunny` - A cherry-hood bunny Codex pet with a sticker-cartoon style.
 - `miku` - A Hatsune Miku-inspired Codex pet.
 
 ## Layout
